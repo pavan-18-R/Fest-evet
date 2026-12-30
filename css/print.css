@@ -1,0 +1,9 @@
+/* Printed tickets and badges: no navigation, no dark backgrounds. */
+@page{margin:12mm}
+header#header,footer#footer,.noprint,#toast,.skip{display:none!important}
+body{background:#fff;color:#000}
+section.wrap{padding:0;max-width:none}
+.ticket{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ticket-body{grid-template-columns:1fr auto}
+.print-badges .filters,.print-badges .row,.print-badges .scroll{display:none!important}
+.print-badges .badges{grid-template-columns:1fr 1fr;margin:0}
